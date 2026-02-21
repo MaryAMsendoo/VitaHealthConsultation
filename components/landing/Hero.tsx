@@ -15,23 +15,22 @@ export default function Hero() {
       <div className="absolute inset-0 flex">
         <div className="text-white max-w-4xl" data-aos="fade-up">
           <h1 className="text-4xl md:text-6xl font-bold mb-3 px-[8%] pt-[8%] md:pt-[5%] leading-tight">
-            Healthcare Without Boundaries. Local Care, Global Standards.
+            Connect with Trusted Hospitals Anytime, Anywhere
           </h1>
           <p className="text-xl px-[8%] mb-8 opacity-95 max-w-2xl">
-            Connect instantly with trusted doctors, manage prescriptions securely, and access quality care from anywhere in the world.
-          </p>
+            VitaHealth makes hospital consultations easier by allowing patients to book appointments, consult doctors online, and receive digital prescriptions securely.          </p>
           <div className="flex flex-col px-[8%] sm:flex-row gap-4">
-            <a 
+            <a
               href="#services"
               className="bg-white px-8 py-4 rounded text-blue-600 text-center font-semibold shadow-lg hover:bg-gray-100 transition-all duration-300"
             >
               Explore Services
             </a>
-            <Link 
+            <Link
               href="/signin"
               className="border-2 border-white px-8 py-4 rounded text-center text-white font-semibold hover:bg-white hover:text-blue-600 transition-all duration-300"
             >
-              Book Appointment
+              Book Consultation
             </Link>
           </div>
         </div>
